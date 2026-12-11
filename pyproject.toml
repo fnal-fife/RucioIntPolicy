@@ -1,9 +1,16 @@
 [project]
-name = "ruciointpolicy"
+name = "RucioIntPolicy"
 version = "0.1.0"
 description = "Test policy package for integration server"
 readme = "README.md"
+authors = [
+    { name = "Brandon White", email =  "bjwhite@fnal.gov" },
+    { name = "Dennis Lee", email = "dylee@fnal.gov" }
+]
+maintainers = [
+    { name = "Dennis Lee", email = "dylee@fnal.gov" }
+]
 requires-python = ">=3.9"
 dependencies = [
-  "metacat"
+  "metacat-client"
 ]
